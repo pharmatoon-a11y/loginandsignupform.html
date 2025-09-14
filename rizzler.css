@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for formahhtanziruz.html */
+
+.form-container {
+  @apply min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-900 via-purple-800 to-pink-700;
+}
+
+.form-card {
+  @apply bg-white/90 rounded-2xl shadow-2xl p-8 w-full max-w-md border border-gray-200;
+  backdrop-filter: blur(6px);
+}
+
+.form-title {
+  @apply text-3xl font-bold text-gray-800 mb-2 tracking-tight;
+}
+
+.form-subtitle {
+  @apply text-gray-500 mb-6 text-sm;
+}
+
+.form-input {
+  @apply w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-400 transition mb-4 bg-white/80 placeholder-gray-400;
+}
+
+.form-button {
+  @apply w-full py-3 rounded-lg bg-gradient-to-r from-pink-500 to-indigo-600 text-white font-semibold shadow-md hover:from-pink-600 hover:to-indigo-700 transition;
+}
+
+.form-link {
+  @apply text-sm text-indigo-600 hover:underline font-medium;
+}
+
+.form-divider {
+  @apply flex items-center my-6;
+}
+.form-divider::before,
+.form-divider::after {
+  content: "";
+  @apply flex-1 h-px bg-gray-300;
+}
+.form-divider span {
+  @apply px-3 text-gray-400 text-xs;
+}
+
+@media (max-width: 400px) {
+  .form-card {
+    @apply p-4;
+  }
+  .form-title {
+    @apply text-2xl;
+  }
+}
